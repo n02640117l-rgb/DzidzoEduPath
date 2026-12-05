@@ -1,11 +1,10 @@
 # DzidzoEduPath
 
-Standalone Zimbabwe admissions and candidate-verification interface.
+DzidzoEduPath is a Next.js Zimbabwe admissions and candidate-verification interface.
 
-Open `index.html` directly in a browser or serve the repository root with any static server:
+## One-click launch
 
-```bash
-python3 -m http.server 8080
-```
+- In VS Code, use **Run and Debug** and choose **Launch DzidzoEduPath**.
+- Or run `npm run launch` on macOS/Linux, or `launch-app.bat` on Windows.
 
-Then visit `http://localhost:8080`.
+The app is available at `http://localhost:3000`.
